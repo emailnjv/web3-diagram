@@ -8,4 +8,5 @@ Cargo.lock
 **/*.rs.bk
 /res/
 /neardev
-.env
+config.bat
+node_modules
