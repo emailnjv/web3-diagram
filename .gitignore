@@ -8,10 +8,11 @@ Cargo.lock
 **/*.rs.bk
 **/res
 /neardev
-.env
 
 .idea
 example/.DS_Store
 example/res
 
 .DS_Store
+config.bat
+node_modules
