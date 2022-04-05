@@ -8,7 +8,6 @@ Cargo.lock
 **/*.rs.bk
 **/res
 /neardev
-.env
 
 .idea
 example/.DS_Store
@@ -20,3 +19,5 @@ example/res
 cargo-diagram/*.md
 **/*.svg
 **/*.png
+config.bat
+node_modules
